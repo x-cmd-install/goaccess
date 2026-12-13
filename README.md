@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,206 · **Forks**: 1,217 · **Open issues**: 2,472 · **Contributors**: 171
+- **Stars**: 21,207 · **Forks**: 1,216 · **Open issues**: 2,474 · **Contributors**: 172
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 357 · **Open PRs**: 12 · **Closed issues**: 2035 · **Open issues**: 437 · **Commits**: 4554
+- **Releases**: 0 · **Merged PRs**: 358 · **Open PRs**: 11 · **Closed issues**: 2036 · **Open issues**: 438 · **Commits**: 4556
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 5 | 1 | 1 | 0 | 26 |
-| last60d | 2026-10-13 | 0 | 8 | 1 | 5 | 1 | 42 |
-| 90d | 2026-09-13 | 0 | 8 | 1 | 8 | 3 | 58 |
-| last180d | 2026-06-15 | 0 | 11 | 2 | 16 | 7 | 105 |
-| 360d | 2025-12-17 | 0 | 19 | 2 | 40 | 18 | 191 |
-| last720d | 2024-12-22 | 0 | 35 | 4 | 101 | 55 | 312 |
-
-## Distribution status
-
-Reported by **128** distros on [repology.org](https://repology.org/project/goaccess). **7** are ✅ on the latest upstream release, **110** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.11` | ⚠️ outdated |
-| Debian 14 | `1.11` | ⚠️ outdated |
-| Debian 13 | `1.9.3` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.9.4` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.8.1` | ⚠️ outdated |
-| Arch | `1.13.1` | ✅ latest |
-| Homebrew | `1.13.1` | ✅ latest |
-| Fedora rawhide | `1.12` | ⚠️ outdated |
-| Nix unstable | `1.12` | ⚠️ outdated |
-| Void | `1.9.3` | ⚠️ outdated |
-| Alpine edge | `1.12` | ⚠️ outdated |
-| openSUSE Tumbleweed | `1.12` | ⚠️ outdated |
+| 30d | 2026-11-13 | 0 | 6 | 0 | 2 | 1 | 28 |
+| last60d | 2026-10-14 | 0 | 8 | 0 | 6 | 2 | 36 |
+| 90d | 2026-09-14 | 0 | 9 | 0 | 8 | 4 | 50 |
+| last180d | 2026-06-16 | 0 | 12 | 1 | 17 | 7 | 107 |
+| 360d | 2025-12-18 | 0 | 20 | 1 | 41 | 19 | 193 |
+| last720d | 2024-12-23 | 0 | 36 | 3 | 102 | 56 | 314 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:21:39Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:04:52Z._

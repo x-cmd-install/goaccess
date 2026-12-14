@@ -42,7 +42,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,207 · **Forks**: 1,216 · **Open issues**: 2,474 · **Contributors**: 172
+- **Stars**: 21,215 · **Forks**: 1,216 · **Open issues**: 2,474 · **Contributors**: 172
 
 ## Totals (cumulative)
 
@@ -52,12 +52,31 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 6 | 0 | 2 | 1 | 28 |
-| last60d | 2026-10-14 | 0 | 8 | 0 | 6 | 2 | 36 |
-| 90d | 2026-09-14 | 0 | 9 | 0 | 8 | 4 | 50 |
-| last180d | 2026-06-16 | 0 | 12 | 1 | 17 | 7 | 107 |
-| 360d | 2025-12-18 | 0 | 20 | 1 | 41 | 19 | 193 |
-| last720d | 2024-12-23 | 0 | 36 | 3 | 102 | 56 | 314 |
+| 30d | 2026-11-14 | 0 | 6 | 0 | 2 | 1 | 28 |
+| last60d | 2026-10-15 | 0 | 8 | 0 | 6 | 2 | 36 |
+| 90d | 2026-09-15 | 0 | 9 | 0 | 8 | 4 | 50 |
+| last180d | 2026-06-17 | 0 | 12 | 1 | 17 | 7 | 107 |
+| 360d | 2025-12-19 | 0 | 20 | 1 | 41 | 19 | 193 |
+| last720d | 2024-12-24 | 0 | 36 | 3 | 102 | 56 | 314 |
+
+## Distribution status
+
+Reported by **128** distros on [repology.org](https://repology.org/project/goaccess). **9** are ✅ on the latest upstream release, **108** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.11` | ⚠️ outdated |
+| Debian 14 | `1.11` | ⚠️ outdated |
+| Debian 13 | `1.9.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.9.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.8.1` | ⚠️ outdated |
+| Arch | `1.13.1` | ✅ latest |
+| Homebrew | `1.13.1` | ✅ latest |
+| Fedora rawhide | `1.13.1` | ✅ latest |
+| Nix unstable | `1.12` | ⚠️ outdated |
+| Void | `1.9.3` | ⚠️ outdated |
+| Alpine edge | `1.12` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.12` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T15:04:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:59:52Z._

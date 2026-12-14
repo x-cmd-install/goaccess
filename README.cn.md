@@ -42,7 +42,7 @@ x install goaccess
 
 ## 流行度
 
-- **Star**: 21,207 · **Fork**: 1,216 · **开放 issue**: 2,474 · **贡献者**: 172
+- **Star**: 21,215 · **Fork**: 1,216 · **开放 issue**: 2,474 · **贡献者**: 172
 
 ## 累计统计
 
@@ -52,12 +52,31 @@ x install goaccess
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 6 | 0 | 2 | 1 | 28 |
-| last60d | 2026-10-14 | 0 | 8 | 0 | 6 | 2 | 36 |
-| 90d | 2026-09-14 | 0 | 9 | 0 | 8 | 4 | 50 |
-| last180d | 2026-06-16 | 0 | 12 | 1 | 17 | 7 | 107 |
-| 360d | 2025-12-18 | 0 | 20 | 1 | 41 | 19 | 193 |
-| last720d | 2024-12-23 | 0 | 36 | 3 | 102 | 56 | 314 |
+| 30d | 2026-11-14 | 0 | 6 | 0 | 2 | 1 | 28 |
+| last60d | 2026-10-15 | 0 | 8 | 0 | 6 | 2 | 36 |
+| 90d | 2026-09-15 | 0 | 9 | 0 | 8 | 4 | 50 |
+| last180d | 2026-06-17 | 0 | 12 | 1 | 17 | 7 | 107 |
+| 360d | 2025-12-19 | 0 | 20 | 1 | 41 | 19 | 193 |
+| last720d | 2024-12-24 | 0 | 36 | 3 | 102 | 56 | 314 |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/goaccess) 上共有 **128** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**108** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.11` | ⚠️ outdated |
+| Debian 14 | `1.11` | ⚠️ outdated |
+| Debian 13 | `1.9.3` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.9.4` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.8.1` | ⚠️ outdated |
+| Arch | `1.13.1` | ✅ latest |
+| Homebrew | `1.13.1` | ✅ latest |
+| Fedora rawhide | `1.13.1` | ✅ latest |
+| Nix unstable | `1.12` | ⚠️ outdated |
+| Void | `1.9.3` | ⚠️ outdated |
+| Alpine edge | `1.12` | ⚠️ outdated |
+| openSUSE Tumbleweed | `1.12` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -68,4 +87,4 @@ goaccess 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261213.yml` · 2026-12-13T15:04:53Z._
+_数据快照: `data/card/261214.yml` · 2026-12-14T14:59:53Z._

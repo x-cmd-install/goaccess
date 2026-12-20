@@ -14,12 +14,12 @@ x install goaccess
 
 ## Code insight
 
-Total: **42,774** lines of code across **110** files in the top 5 languages.
+Total: **42,795** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | C | 32,183 | 6,813 | 5,889 | 50 |
-| JavaScript | 4,241 | 443 | 809 | 7 |
+| JavaScript | 4,262 | 447 | 810 | 7 |
 | CHeader | 3,593 | 1,854 | 662 | 49 |
 | Css | 2,240 | 67 | 367 | 3 |
 | Automake | 260 | 13 | 24 | 1 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,217 · **Forks**: 1,216 · **Open issues**: 2,474 · **Contributors**: 172
+- **Stars**: 21,220 · **Forks**: 1,218 · **Open issues**: 2,474 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 358 · **Open PRs**: 11 · **Closed issues**: 2037 · **Open issues**: 437 · **Commits**: 4558
+- **Releases**: 0 · **Merged PRs**: 360 · **Open PRs**: 11 · **Closed issues**: 2038 · **Open issues**: 436 · **Commits**: 4562
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 6 | 0 | 2 | 0 | 30 |
-| last60d | 2026-10-19 | 0 | 7 | 0 | 6 | 1 | 38 |
-| 90d | 2026-09-19 | 0 | 9 | 0 | 8 | 3 | 52 |
-| last180d | 2026-06-21 | 0 | 12 | 1 | 18 | 6 | 109 |
-| 360d | 2025-12-23 | 0 | 20 | 1 | 41 | 18 | 195 |
-| last720d | 2024-12-28 | 0 | 36 | 3 | 103 | 55 | 316 |
+| 30d | 2026-11-20 | 0 | 8 | 0 | 2 | 0 | 34 |
+| last60d | 2026-10-21 | 0 | 9 | 0 | 6 | 1 | 42 |
+| 90d | 2026-09-21 | 0 | 11 | 0 | 8 | 3 | 56 |
+| last180d | 2026-06-23 | 0 | 14 | 1 | 18 | 6 | 113 |
+| 360d | 2025-12-25 | 0 | 22 | 1 | 41 | 18 | 199 |
+| last720d | 2024-12-30 | 0 | 38 | 3 | 103 | 55 | 320 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:02:01Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:43:10Z._

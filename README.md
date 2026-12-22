@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,224 · **Forks**: 1,219 · **Open issues**: 2,474 · **Contributors**: 174
+- **Stars**: 21,227 · **Forks**: 1,221 · **Open issues**: 2,474 · **Contributors**: 174
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 360 · **Open PRs**: 14 · **Closed issues**: 2038 · **Open issues**: 436 · **Commits**: 4562
+- **Releases**: 0 · **Merged PRs**: 360 · **Open PRs**: 16 · **Closed issues**: 2038 · **Open issues**: 436 · **Commits**: 4562
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 8 | 3 | 2 | 0 | 32 |
-| last60d | 2026-10-22 | 0 | 9 | 3 | 6 | 1 | 40 |
-| 90d | 2026-09-22 | 0 | 11 | 3 | 8 | 3 | 52 |
-| last180d | 2026-06-24 | 0 | 14 | 4 | 17 | 6 | 113 |
-| 360d | 2025-12-26 | 0 | 22 | 4 | 41 | 18 | 199 |
-| last720d | 2024-12-31 | 0 | 38 | 6 | 102 | 55 | 320 |
+| 30d | 2026-11-22 | 0 | 8 | 5 | 2 | 0 | 32 |
+| last60d | 2026-10-23 | 0 | 9 | 5 | 3 | 0 | 40 |
+| 90d | 2026-09-23 | 0 | 11 | 5 | 8 | 3 | 52 |
+| last180d | 2026-06-25 | 0 | 14 | 6 | 17 | 6 | 113 |
+| 360d | 2025-12-27 | 0 | 22 | 6 | 41 | 18 | 199 |
+| last720d | 2025-01-01 | 0 | 38 | 8 | 102 | 55 | 320 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:38:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:26:53Z._

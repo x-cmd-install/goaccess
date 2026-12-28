@@ -14,15 +14,15 @@ x install goaccess
 
 ## Code insight
 
-Total: **42,947** lines of code across **110** files in the top 5 languages.
+Total: **42,931** lines of code across **110** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,316 | 6,844 | 5,920 | 50 |
-| JavaScript | 4,271 | 448 | 812 | 7 |
+| C | 32,322 | 6,844 | 5,920 | 50 |
+| JavaScript | 4,252 | 440 | 809 | 7 |
 | CHeader | 3,603 | 1,855 | 662 | 49 |
 | Css | 2,240 | 67 | 367 | 3 |
-| Automake | 260 | 13 | 24 | 1 |
+| Automake | 257 | 13 | 23 | 1 |
 
 ## OpenSSF Scorecard
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,241 · **Forks**: 1,230 · **Open issues**: 2,474 · **Contributors**: 179
+- **Stars**: 21,242 · **Forks**: 1,231 · **Open issues**: 2,474 · **Contributors**: 181
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 369 · **Open PRs**: 20 · **Closed issues**: 2043 · **Open issues**: 431 · **Commits**: 4577
+- **Releases**: 0 · **Merged PRs**: 375 · **Open PRs**: 17 · **Closed issues**: 2046 · **Open issues**: 428 · **Commits**: 4586
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 16 | 9 | 2 | 0 | 47 |
-| last60d | 2026-10-28 | 0 | 18 | 9 | 3 | 0 | 55 |
-| 90d | 2026-09-28 | 0 | 20 | 9 | 7 | 2 | 67 |
-| last180d | 2026-06-30 | 0 | 23 | 10 | 17 | 5 | 128 |
-| 360d | 2026-01-01 | 0 | 31 | 10 | 40 | 17 | 214 |
-| last720d | 2025-01-06 | 0 | 47 | 12 | 99 | 54 | 335 |
+| 30d | 2026-11-28 | 0 | 22 | 6 | 2 | 0 | 53 |
+| last60d | 2026-10-29 | 0 | 24 | 6 | 3 | 0 | 63 |
+| 90d | 2026-09-29 | 0 | 26 | 6 | 7 | 2 | 75 |
+| last180d | 2026-07-01 | 0 | 29 | 7 | 17 | 5 | 137 |
+| 360d | 2026-01-02 | 0 | 37 | 7 | 40 | 17 | 223 |
+| last720d | 2025-01-07 | 0 | 53 | 9 | 99 | 53 | 344 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:35:53Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:32:55Z._

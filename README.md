@@ -14,25 +14,25 @@ x install goaccess
 
 ## Code insight
 
-Total: **42,966** lines of code across **109** files in the top 5 languages.
+Total: **42,991** lines of code across **109** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 32,396 | 6,858 | 5,932 | 50 |
+| C | 32,398 | 6,859 | 5,933 | 50 |
 | JavaScript | 4,228 | 421 | 806 | 6 |
 | CHeader | 3,613 | 1,857 | 664 | 49 |
 | Css | 2,240 | 67 | 367 | 3 |
-| Automake | 257 | 13 | 23 | 1 |
+| Automake | 259 | 13 | 24 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **5.5 / 10**
+Overall score: **6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 5/29 approved changesets -- score normalized to 1
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
 
 ## Source
 
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 21,251 · **Forks**: 1,237 · **Open issues**: 2,474 · **Contributors**: 187
+- **Stars**: 21,250 · **Forks**: 1,237 · **Open issues**: 2,474 · **Contributors**: 190
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 387 · **Open PRs**: 18 · **Closed issues**: 2048 · **Open issues**: 426 · **Commits**: 4607
+- **Releases**: 0 · **Merged PRs**: 390 · **Open PRs**: 16 · **Closed issues**: 2048 · **Open issues**: 426 · **Commits**: 4613
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 34 | 7 | 2 | 0 | 74 |
-| last60d | 2026-11-01 | 0 | 36 | 7 | 3 | 0 | 84 |
-| 90d | 2026-10-02 | 0 | 38 | 7 | 7 | 1 | 96 |
-| last180d | 2026-07-04 | 0 | 41 | 8 | 17 | 5 | 158 |
-| 360d | 2026-01-05 | 0 | 49 | 8 | 40 | 17 | 244 |
-| last720d | 2025-01-10 | 0 | 65 | 10 | 97 | 53 | 365 |
+| 30d | 2026-12-02 | 0 | 37 | 5 | 2 | 0 | 80 |
+| last60d | 2026-11-02 | 0 | 39 | 5 | 3 | 0 | 90 |
+| 90d | 2026-10-03 | 0 | 41 | 5 | 7 | 1 | 102 |
+| last180d | 2026-07-05 | 0 | 44 | 6 | 17 | 5 | 164 |
+| 360d | 2026-01-06 | 0 | 52 | 6 | 40 | 17 | 250 |
+| last720d | 2025-01-11 | 0 | 68 | 8 | 97 | 53 | 371 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for goaccess lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T07:23:48Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:40:00Z._

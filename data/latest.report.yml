@@ -2,12 +2,12 @@ about:
   description: "GoAccess is a real-time web log analyzer and interactive viewer that runs in a terminal in *nix systems or through your browser."
   license: MIT
   homepage: https://goaccess.io
-  head: 9d99007
+  head: bcd9fa0
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:39:38Z
+  collectedAt: 2027-01-02T07:14:06Z
 timeline:
   created: 2013-07-14
   lastCommit: 2027-01-01
@@ -17,86 +17,86 @@ timeline:
 popularity:
   star: 21250
   watcher: 290
-  fork: 1237
+  fork: 1238
   release: 0
-  contributor: 190
-  pullRequest: 447
+  contributor: 191
+  pullRequest: 450
   issue: 2474
 language:
-  C: 1552332
+  C: 1552634
   JavaScript: 160752
-  Roff: 76966
+  Roff: 77100
   CSS: 40007
   HTML: 14113
   M4: 9693
   Makefile: 8557
   Shell: 1237
   Dockerfile: 1069
-totalBytes: 1864726
+totalBytes: 1865162
 recent:
   last30d:
-    since: 2026-12-02
-    release: 0
-    mergedPR: 37
-    openPR: 5
-    closedIssue: 2
-    openIssue: 0
-    commit: 80
-  last60d:
-    since: 2026-11-02
+    since: 2026-12-03
     release: 0
     mergedPR: 39
-    openPR: 5
-    closedIssue: 3
+    openPR: 6
+    closedIssue: 2
     openIssue: 0
-    commit: 90
-  last90d:
-    since: 2026-10-03
+    commit: 82
+  last60d:
+    since: 2026-11-03
     release: 0
     mergedPR: 41
-    openPR: 5
+    openPR: 6
+    closedIssue: 3
+    openIssue: 0
+    commit: 92
+  last90d:
+    since: 2026-10-04
+    release: 0
+    mergedPR: 43
+    openPR: 6
     closedIssue: 7
     openIssue: 1
-    commit: 102
+    commit: 104
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 0
-    mergedPR: 44
-    openPR: 6
+    mergedPR: 46
+    openPR: 7
     closedIssue: 17
     openIssue: 5
-    commit: 164
+    commit: 166
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 0
-    mergedPR: 52
-    openPR: 6
+    mergedPR: 54
+    openPR: 7
     closedIssue: 40
     openIssue: 17
-    commit: 250
+    commit: 252
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 0
-    mergedPR: 68
-    openPR: 8
+    mergedPR: 70
+    openPR: 9
     closedIssue: 97
     openIssue: 53
-    commit: 371
+    commit: 372
 total:
   release: 0
-  mergedPR: 390
-  openPR: 16
+  mergedPR: 392
+  openPR: 17
   closedIssue: 2048
   openIssue: 426
-  commit: 4613
+  commit: 4615
 ---
 path: /home/runner/.x-repo/github.com/allinurl/goaccess
-collectedAt: 2027-01-01T07:39:40Z
+collectedAt: 2027-01-02T07:14:08Z
 loc:
   C:
-    code: 32398
-    comments: 6859
-    blanks: 5933
+    code: 32400
+    comments: 6865
+    blanks: 5932
     files: 50
   JavaScript:
     code: 4228
@@ -104,7 +104,7 @@ loc:
     blanks: 806
     files: 6
   CHeader:
-    code: 3613
+    code: 3614
     comments: 1857
     blanks: 664
     files: 49
@@ -164,9 +164,9 @@ loc:
     blanks: 260
     files: 4
 total:
-  code: 43279
-  comments: 10501
-  blanks: 8205
+  code: 43282
+  comments: 10507
+  blanks: 8204
   files: 127
 ---
 date: "2026-12-28"
